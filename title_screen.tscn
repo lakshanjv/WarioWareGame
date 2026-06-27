@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://oi3ahh0psdgp"]
+
+[ext_resource type="Script" uid="uid://l17ly00ad531" path="res://title_screen.gd" id="1_ak2if"]
+[ext_resource type="Texture2D" uid="uid://dnxdu8mfjkmep" path="res://5770305769718460.webp" id="1_v6p8y"]
+
+[node name="TitleScreen" type="Node2D" unique_id=287411835]
+position = Vector2(3, -1)
+script = ExtResource("1_ak2if")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1714036218]
+offset_left = -5.0
+offset_right = 1159.0
+offset_bottom = 656.0
+texture = ExtResource("1_v6p8y")
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=817274723]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 365.0
+offset_top = 123.0
+offset_right = 984.0
+offset_bottom = 303.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 40
+theme_override_font_sizes/normal_font_size = 108
+text = "WarioWare"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1406742831]
+offset_left = 473.0
+offset_top = 279.0
+offset_right = 818.0
+offset_bottom = 506.0
+
+[node name="Start" type="Button" parent="VBoxContainer" unique_id=1378871922]
+layout_mode = 2
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 26
+text = "Start"
+
+[node name="Settings" type="Button" parent="VBoxContainer" unique_id=845560215]
+layout_mode = 2
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 26
+text = "Settings"
+
+[node name="Quit" type="Button" parent="VBoxContainer" unique_id=449596577]
+layout_mode = 2
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 26
+text = "Quit"
+
+[connection signal="pressed" from="VBoxContainer/Start" to="." method="_on_start_pressed"]
